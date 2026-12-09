@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Markdown docs">
+  <path fill="#4338CA" d="M104 35h203l94 94v315a30 30 0 0 1-30 30H104a30 30 0 0 1-30-30V65a30 30 0 0 1 30-30z"/>
+  <path fill="#A5B4FC" d="M307 35v73a21 21 0 0 0 21 21h73z"/>
+  <rect x="113" y="155" width="250" height="84" rx="18" fill="#F8FAFC"/>
+  <path fill="#14B8A6" d="M130 172h34l22 26 22-26h34v50h-22v-25l-34 37-34-37v25h-22z"/>
+  <path fill="#F59E0B" d="M285 171h43v29h23l-45 35-45-35h24z"/>
+  <rect x="113" y="270" width="208" height="18" rx="9" fill="#C7D2FE"/>
+  <rect x="113" y="307" width="170" height="18" rx="9" fill="#C7D2FE"/>
+  <rect x="113" y="344" width="132" height="18" rx="9" fill="#C7D2FE"/>
+  <circle cx="383" cy="392" r="91" fill="#0D9488"/>
+  <path d="m339 392 29 29 57-61" fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

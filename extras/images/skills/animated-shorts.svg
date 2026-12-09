@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">animated-shorts</title>
+  <g transform="scale(2)">
+    <rect x="70" y="14" width="116" height="228" rx="20" fill="#241726"/>
+    <rect x="80" y="26" width="96" height="204" rx="12" fill="#3E7FD2"/>
+    <path d="M80 26h96v70q-48-26-96 0Z" fill="#7FB2EA"/>
+    <circle cx="150" cy="58" r="13" fill="#FFCF5E"/>
+    <path d="M80 150l22-40 22 26 20-30 32 44v80H80Z" fill="#E07A4F"/>
+    <path d="M80 160h96v70H80Z" fill="#5BBF7A"/>
+    <path d="M92 132h24v28H92Z" fill="#F2D6A2" stroke="#030303" stroke-width="3"/>
+    <path d="M140 124h26v36h-26Z" fill="#C8553D" stroke="#030303" stroke-width="3"/>
+    <ellipse cx="128" cy="150" rx="15" ry="17" fill="#FFE3C4" stroke="#241726" stroke-width="4"/>
+    <circle cx="123" cy="148" r="2.6" fill="#241726"/>
+    <circle cx="133" cy="148" r="2.6" fill="#241726"/>
+    <path d="M122 157q6 5 12 0" fill="none" stroke="#241726" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M128 167v26M128 176l-12 10M128 176l12-8M128 193l-9 18M128 193l9 18" fill="none" stroke="#241726" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="128" cy="214" rx="16" ry="4" fill="#1D5E3A" opacity=".55"/>
+    <path d="M20 78l30 10M16 118h32M22 158l28-8" fill="none" stroke="#22C7B5" stroke-width="7" stroke-linecap="round"/>
+    <path d="M206 70l8 16 17 3-12 12 3 17-16-8-16 8 3-17-12-12 17-3Z" fill="#F46E9D"/>
+    <path d="M200 150q20-6 32 8" fill="none" stroke="#885AF5" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
