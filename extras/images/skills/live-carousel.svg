@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">live-carousel</title>
+  <g transform="scale(2)">
+    <rect x="14" y="58" width="72" height="90" rx="12" fill="#0A1A45" opacity=".55"/>
+    <rect x="170" y="58" width="72" height="90" rx="12" fill="#0A1A45" opacity=".55"/>
+    <rect x="62" y="36" width="132" height="165" rx="16" fill="#050D24"/>
+    <path d="M62 120h132" stroke="#5FD4FF" stroke-opacity=".18" stroke-width="2"/>
+    <path d="M106 36v165M150 36v165" stroke="#5FD4FF" stroke-opacity=".18" stroke-width="2"/>
+    <rect x="78" y="62" width="88" height="22" rx="4" fill="#DFF3FF"/>
+    <rect x="78" y="90" width="60" height="22" rx="4" fill="#8FD8FF"/>
+    <rect x="78" y="122" width="72" height="10" rx="5" fill="#1F4FFF"/>
+    <circle cx="168" cy="146" r="14" fill="#FF7A3D"/>
+    <ellipse cx="168" cy="164" rx="12" ry="3" fill="#FF7A3D" opacity=".35"/>
+    <path d="M76 176h104" stroke="#5FD4FF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M128 168v16" stroke="#FF7A3D" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="112" cy="222" r="5" fill="#5FD4FF"/>
+    <circle cx="128" cy="222" r="5" fill="#C3CBE9"/>
+    <circle cx="144" cy="222" r="5" fill="#C3CBE9"/>
+    <path d="M206 102q14 0 14 14M214 92q24 2 24 24" fill="none" stroke="#22C7B5" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
