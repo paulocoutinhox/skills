@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.pushover.replace-name</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>MESSAGE_TITLE</key>
+    <string>Replace title</string>
+    <key>MESSAGE_TEXT</key>
+    <string>Replace message</string>
+    <key>FIRST_DAY</key>
+    <string>2026-12-24</string>
+    <key>LAST_DAY</key>
+    <string>2026-12-24</string>
+  </dict>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-c</string>
+    <string>
+today=$(date +%F)
+[[ "$today" &lt; "$FIRST_DAY" ]] &amp;&amp; exit 0
+
+if [[ ! "$today" &gt; "$LAST_DAY" ]]; then
+  source "$HOME/.zshrc" &gt;/dev/null 2&gt;&amp;1
+  answer=$(printf 'form-string = "token=%s"\nform-string = "user=%s"\n' "$PUSHOVER_API_TOKEN" "$PUSHOVER_USER_KEY" | curl --silent --show-error --max-time 30 --retry 3 --retry-delay 10 --retry-all-errors --config - --form-string "title=$MESSAGE_TITLE" --form-string "message=$MESSAGE_TEXT" https://api.pushover.net/1/messages.json 2&gt;&amp;1)
+  echo "$(date '+%F %T %z') $answer"
+  [[ "$answer" == *'"status":1'* ]] || exit 1
+fi
+
+[[ "$today" &lt; "$LAST_DAY" ]] &amp;&amp; exit 0
+rm -f "${HOME:?}/Library/LaunchAgents/local.pushover.replace-name.plist"
+launchctl bootout "gui/$(id -u)/local.pushover.replace-name"
+    </string>
+  </array>
+  <key>StandardOutPath</key>
+  <string>/Users/replace-user/Library/Logs/local.pushover.replace-name.log</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Month</key>
+    <integer>12</integer>
+    <key>Day</key>
+    <integer>24</integer>
+    <key>Hour</key>
+    <integer>9</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+</dict>
+</plist>

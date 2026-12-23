@@ -1,0 +1,25 @@
+# Sources
+
+README sources reviewed on 2026-11-29. These are sources for the current documented surfaces, not guarantees that every host or project supports the same options.
+
+- [Paulo Skills README](https://github.com/paulocoutinhox/skills), [FastKit README](https://github.com/paulocoutinhox/fastkit) and [PolyGlue README](https://github.com/polyglue/polyglue): owner examples of centered branding, short descriptions, compact badges, emoji headings and linked documentation. PolyGlue establishes the preferred header order: logo, title, subtitle, then badges. These are presentation preferences, not universal Markdown requirements.
+- [GitHub README documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) and [formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax): repository-relative links, images and headings. Verify the actual target renderer and anchors.
+- [GitHub workflow status badges](https://docs.github.com/en/actions/how-tos/monitor-workflows/add-a-status-badge): Native workflow badges and branch/event selection. A workflow badge is not a per-job badge.
+- [Shields.io workflow status](https://shields.io/badges/git-hub-actions-workflow-status) and [static badges](https://shields.io/badges/): dynamic workflow endpoint and flat style; static badges must not pretend to report live CI.
+- [GitLab badges](https://docs.gitlab.com/user/project/badges/): Native pipeline and configured coverage badges with style options.
+- [Bitbucket build integration](https://support.atlassian.com/bitbucket-cloud/docs/integrate-your-build-system-with-bitbucket-cloud/) and [pipeline UI](https://support.atlassian.com/bitbucket-cloud/docs/view-your-pipeline/): build status and steps.
+- [GitHub repository topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics): Discoverability metadata, distinct from Git tags and README badges; lowercase letters/digits/hyphens, 50 characters per topic and up to 20 topics.
+
+- [README files of npm packages](https://docs.npmjs.com/about-package-readme-files/) and [PyPI-friendly README](https://packaging.python.org/en/latest/guides/making-a-pypi-friendly-readme/): package-root README, description content type and distribution checks. Verified 2026-11-29.
+- [GitHub technical writing templates](https://docs.github.com/en/contributing/writing-for-github-docs/templates): Reader-oriented structure and links to focused guidance.
+
+Checked on 2026-12-02 for the docs tree and the page pattern:
+
+- [GitHub basic formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax): Anchors are lowercase, spaces become hyphens, other punctuation and markup are removed, repeats get `-1`, and relative links follow the current branch and work in clones. The page says nothing about emoji, so the emoji rule comes from a rendered page: GitHub gave the heading `## 🚀 Project` of a README the id `user-content--project`, which links as `#-project`.
+- [GFM tables extension](https://github.github.com/gfm/#tables-extension-): The header and delimiter rows must match, a body row with fewer cells gets empty ones and the excess of a longer row is ignored, `\|` escapes a pipe even inside code spans, no block element fits in a cell, and a table ends at the first empty line. Rendering a sample through GitHub's Markdown API (`gh api markdown`) dropped the third cell of a three-cell row under a two-column header and filled a one-cell row, with no warning.
+- [About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes): GitHub surfaces a README from `.github`, the root and `docs`, in that order, builds an outline from headings, and truncates a rendered README past 500 KiB.
+- [GitHub code blocks](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks): An optional language identifier enables highlighting through Linguist, and four backticks wrap a block that shows three.
+- [GitHub workflow status badges](https://docs.github.com/en/actions/how-tos/monitor-workflows/add-a-status-badge), rechecked: the native badge URL, `?branch=` and `?event=push`, and the default branch by default, falling back to the latest run of any branch when it has none. A Shields.io workflow badge with `style=flat` answered with an SVG for a public repository.
+- The docs tree, the index tables, the split of guides and reference pages, the page pattern and the list of checks come from the owner's documentation pattern for a large multi-platform project, whose tests check them on every change. They are the owner's conventions, not Markdown requirements, and a project's own written rules win.
+
+Check the real project's links, settings, CI and permissions at use time.
